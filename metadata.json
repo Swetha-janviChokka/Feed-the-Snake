@@ -1,0 +1,6 @@
+{
+  "name": "Neon Snake & Synth",
+  "description": "A retro-futuristic Snake game built with React and Tailwind CSS, featuring a built-in synthwave music player, dynamic difficulty modes, and synthesized 8-bit sound effects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
